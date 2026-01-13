@@ -1,0 +1,92 @@
+/* ============================= */
+/*  MANAGE BOOKS – LIBRARIAN     */
+/* ============================= */
+
+.librarian-manage-books {
+  width: 100%;
+}
+
+/* ===== PAGE HEADER ===== */
+.librarian-manage-books .librarian-page__header {
+  margin-bottom: 24px;
+}
+
+.librarian-manage-books .librarian-page__title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* ===== TABLE ===== */
+.librarian-manage-books .librarian-books-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+}
+
+.librarian-manage-books th,
+.librarian-manage-books td {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 14px;
+  color: #1e293b;
+}
+
+.librarian-manage-books thead {
+  background: #f8fafc;
+}
+
+.librarian-manage-books th {
+  font-weight: 600;
+  color: #334155;
+}
+
+.librarian-manage-books tbody tr {
+  border-top: 1px solid #e5e7eb;
+}
+
+.librarian-manage-books tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+/* ===== STATUS ===== */
+.librarian-manage-books .librarian-status {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.librarian-manage-books .librarian-status--available {
+  color: #16a34a;
+}
+
+.librarian-manage-books .librarian-status--borrowed {
+  color: #dc2626;
+}
+
+/* ===== ACTION BUTTON ===== */
+.librarian-manage-books .librarian-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.librarian-manage-books .librarian-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Primary button */
+.librarian-manage-books .librarian-btn--primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.librarian-manage-books .librarian-btn--primary:hover {
+  background-color: #1d4ed8;
+}

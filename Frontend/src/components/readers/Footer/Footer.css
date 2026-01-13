@@ -1,0 +1,11 @@
+.reader-footer {
+  height: 44px;                /* 🔒 CỐ ĐỊNH */
+  flex-shrink: 0;              /* 🔒 KHÔNG BỊ ÉP */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e5e7eb;
+  color: #374151;
+  font-size: 13px;
+  border-top: 1px solid #d1d5db;
+}

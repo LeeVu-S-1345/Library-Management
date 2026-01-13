@@ -1,0 +1,13 @@
+.librarian-layout .librarian-footer {
+  padding: 12px 0;
+  flex-shrink: 0;
+
+  background-color: #97badc;
+  color: #1b1d20;
+  border-top: 1px solid #e5e7eb;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+}

@@ -1,0 +1,15 @@
+.book-detail {
+  max-width: 700px;
+  margin: auto;
+}
+
+.detail-card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.detail-card p {
+  margin-bottom: 10px;
+}

@@ -1,0 +1,137 @@
+/* ================================
+   HEADER ROOT
+================================ */
+.app-header {
+  height: 64px;
+  width: 100%;
+  background: #f3f7fa;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 24px;
+  box-sizing: border-box;
+
+  border-bottom: 2px solid #e2e8f0;
+}
+
+/* ================================
+   LEFT
+================================ */
+.app-header__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+/* ================================
+   RIGHT
+================================ */
+.app-header__right {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* ================================
+   USER BUTTON (KHÔNG TÁCH KHỐI)
+================================ */
+.user-menu-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: transparent;
+  border: none;
+  cursor: pointer;
+
+  padding: 6px 10px;
+  border-radius: 8px;
+
+  transition: background 0.2s ease;
+}
+
+.user-menu-btn:hover {
+  background: #f1f5f9;
+}
+
+.user-icon {
+  font-size: 26px;
+  color: #4f46e5;
+}
+
+.user-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.chevron {
+  font-size: 12px;
+  color: #64748b;
+  transition: transform 0.2s ease;
+}
+
+.chevron.open {
+  transform: rotate(180deg);
+}
+
+/* ================================
+   DROPDOWN
+================================ */
+.user-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+
+  width: 220px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+
+  padding: 8px;
+  z-index: 3000;
+}
+
+/* ================================
+   DROPDOWN ITEMS
+================================ */
+.dropdown-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+
+  font-size: 14px;
+  color: #334155;
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background: #f1f5f9;
+}
+
+.dropdown-item.danger {
+  color: #dc2626;
+}
+
+.dropdown-item.danger:hover {
+  background: #fee2e2;
+}
+
+.dropdown-divider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 6px 0;
+}

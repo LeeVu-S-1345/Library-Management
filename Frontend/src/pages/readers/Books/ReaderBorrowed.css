@@ -1,0 +1,44 @@
+.page-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+/* CARD */
+.borrowed-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* TABLE */
+.borrowed-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.borrowed-card th {
+  text-align: left;
+  font-weight: 600;
+  padding: 14px;
+  background: #f9fafb;
+}
+
+.borrowed-card td {
+  padding: 14px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* STATUS */
+.status {
+  font-weight: 600;
+}
+
+.status.on-time {
+  color: #16a34a;
+}
+
+.status.due-soon {
+  color: #f59e0b;
+}

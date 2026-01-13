@@ -1,0 +1,136 @@
+/* ===== HEADER ===== */
+.reader-header {
+  height: 64px;
+  padding: 0 24px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== TITLE ===== */
+.reader-header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ===== AUTH BUTTONS (NOT LOGIN) ===== */
+.reader-header-auth {
+  display: flex;
+  gap: 12px;
+}
+
+.reader-header-auth button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.reader-header-auth button:first-child {
+  background: #fff;
+  color: #4f46e5;
+}
+
+.reader-header-auth .secondary {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+.reader-header-auth button:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
+
+/* ===== USER AREA ===== */
+.reader-header-user {
+  position: relative;
+  font-weight: 500;
+}
+
+.reader-header-user span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.reader-header-user span:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ===== DROPDOWN MENU ===== */
+.user-menu {
+  position: absolute;
+  right: 0;
+  top: 44px;
+
+  background: #fff;
+  color: #333;
+  border-radius: 12px;
+  width: 220px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  padding: 8px 0;
+  animation: dropdownFade 0.25s ease;
+  z-index: 100;
+}
+
+/* ===== MENU ITEM ===== */
+.user-menu li {
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.user-menu li:hover {
+  background: #f3f4f6;
+}
+
+/* ===== LOGOUT ===== */
+.user-menu .logout {
+  color: #ef4444;
+  font-weight: 500;
+}
+
+.user-menu .logout:hover {
+  background: #fee2e2;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reader-header-user span,
+.reader-header-auth button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar-icon {
+  font-size: 20px;
+}

@@ -1,0 +1,31 @@
+.librarian-layout .librarian-dashboard__title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #111827;
+}
+
+.librarian-layout .librarian-dashboard__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.librarian-layout .librarian-dashboard__card {
+  background-color: #ffffff;
+  padding: 20px 24px;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.librarian-layout .librarian-dashboard__label {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.librarian-layout .librarian-dashboard__value {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+}

@@ -1,0 +1,51 @@
+/* =========================
+   ROOT
+========================= */
+.reader-layout {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+/* =========================
+   BODY
+========================= */
+.reader-body {
+  flex: 1;
+  display: flex;
+  overflow: hidden; /* 🔑 NGĂN SCROLL TOÀN TRANG */
+}
+
+/* =========================
+   SIDEBAR (STATIC)
+========================= */
+.reader-sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  overflow: hidden; /* ❌ sidebar KHÔNG scroll */
+}
+
+/* =========================
+   MAIN CONTENT (SCROLL)
+========================= */
+.reader-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto; /* ✅ CHỈ CONTENT SCROLL */
+  overflow-x: hidden;
+  background: #f3f4f6;
+}
+
+/* =========================
+   PAGE WIDTH
+========================= */
+.reader-page {
+  flex: 1;
+  padding: 24px 32px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}

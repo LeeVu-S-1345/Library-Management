@@ -1,0 +1,110 @@
+.work-schedule-page {
+  padding: 24px;
+}
+
+/* HEADER */
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.page-header p {
+  color: #666;
+  margin-top: 6px;
+}
+
+/* LAYOUT */
+.schedule-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 28px;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+/* CALENDAR */
+.react-calendar {
+  border: none;
+  border-radius: 14px;
+}
+
+.react-calendar__tile--now {
+  background: #eef4ff !important;
+  border-radius: 10px;
+}
+
+.react-calendar__tile--active {
+  background: #2c7be5 !important;
+  color: #fff !important;
+  border-radius: 10px;
+}
+
+/* Mark days with schedule */
+.has-schedule {
+  position: relative;
+}
+
+.has-schedule::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #2c7be5;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* SCHEDULE LIST */
+.schedule-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.schedule-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #f8f9fb;
+  margin-bottom: 12px;
+}
+
+.room-badge {
+  background: #2c7be5;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.time-text {
+  font-weight: 500;
+}
+
+/* EMPTY */
+.empty-schedule {
+  padding: 24px;
+  text-align: center;
+  color: #777;
+  background: #f8f9fb;
+  border-radius: 12px;
+}

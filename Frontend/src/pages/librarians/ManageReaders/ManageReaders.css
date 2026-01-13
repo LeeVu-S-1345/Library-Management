@@ -1,0 +1,91 @@
+/* Scope toàn bộ trang */
+.librarian-manage-readers {
+  width: 100%;
+}
+
+/* ===== TABLE ===== */
+.librarian-manage-readers .librarian-readers-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.librarian-manage-readers th,
+.librarian-manage-readers td {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.librarian-manage-readers thead {
+  background: #f8fafc;
+}
+
+.librarian-manage-readers th {
+  font-weight: 600;
+  color: #334155;
+}
+
+.librarian-manage-readers tbody tr {
+  border-top: 1px solid #e5e7eb;
+}
+
+.librarian-manage-readers tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* ===== STATUS ===== */
+.librarian-status {
+  font-weight: 600;
+}
+
+.librarian-status--active {
+  color: #16a34a;
+}
+
+.librarian-status--suspended {
+  color: #dc2626;
+}
+
+/* ===== ACTIONS ===== */
+.librarian-table__actions {
+  white-space: nowrap;
+}
+
+.librarian-btn {
+  padding: 6px 12px;
+  margin-right: 6px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.librarian-btn:last-child {
+  margin-right: 0;
+}
+
+.librarian-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Button variants */
+.librarian-btn--success {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.librarian-btn--warning {
+  background: #f59e0b;
+  color: #ffffff;
+}
+
+.librarian-btn--danger {
+  background: #dc2626;
+  color: #ffffff;
+}
